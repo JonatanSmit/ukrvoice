@@ -1,0 +1,33 @@
+[package]
+name = "uv-asr"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+uv-domain = { path = "../uv-domain" }
+serde = { version = "1", features = ["derive"] }
+thiserror = "1"
+serde_json = "1"
+
+[dev-dependencies]
+uv-audio = { path = "../uv-audio" }
+uv-export = { path = "../uv-export" }
+uv-eval = { path = "../uv-eval" }
+
+[dependencies.candle-core]
+version = "0.8"
+optional = true
+
+[dependencies.candle-nn]
+version = "0.8"
+optional = true
+
+[dependencies.candle-transformers]
+version = "0.8"
+optional = true
+
+[features]
+default = ["candle-backend"]
+candle-backend = ["candle-core", "candle-nn", "candle-transformers"]
+mock-backend = []

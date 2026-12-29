@@ -1,0 +1,13 @@
+{
+  "repo": "google/fleurs",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "split": "dev",
+  "language": "uk_ua",
+  "file": "data/uk_ua/audio/dev.tar.gz",
+  "sha256": "0f2b35ffe6277d53a19ce440a0195e86a34aaf94a2063c7f8d75b2afbe3f38da",
+  "git_blob": null,
+  "pinned_lfs_sha256": "0f2b35ffe6277d53a19ce440a0195e86a34aaf94a2063c7f8d75b2afbe3f38da",
+  "bytes": 166536328,
+  "license": "CC-BY-4.0",
+  "source": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/uk_ua/audio/dev.tar.gz"
+}

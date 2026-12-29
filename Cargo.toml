@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "uv-domain",
+    "uv-audio",
+    "uv-asr",
+    "uv-segment",
+    "uv-uk",
+    "uv-diarization",
+    "uv-jobs",
+    "uv-export",
+    "uv-eval",
+    "apps/ukrvoice-cli",
+]
+
+[profile.release]
+opt-level = 2

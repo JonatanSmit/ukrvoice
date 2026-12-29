@@ -1,0 +1,25 @@
+[package]
+name = "uv-audio"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+uv-domain = { path = "../uv-domain" }
+symphonia = { version = "0.6", default-features = false, features = [
+    "mp3",
+    "flac",
+    "vorbis",
+    "pcm",
+    "aac",
+    "wav",
+    "isomp4",
+    "mkv",
+    "ogg",
+] }
+symphonia-core = "0.6"
+rubato = "0.11"
+thiserror = "1"
+
+[dev-dependencies]
+hound = "3"

@@ -1,0 +1,23 @@
+[package]
+name = "ukrvoice-cli"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+uv-domain = { path = "../../uv-domain" }
+uv-audio = { path = "../../uv-audio" }
+uv-asr = { path = "../../uv-asr" }
+uv-segment = { path = "../../uv-segment" }
+uv-uk = { path = "../../uv-uk" }
+uv-diarization = { path = "../../uv-diarization" }
+uv-jobs = { path = "../../uv-jobs" }
+uv-export = { path = "../../uv-export" }
+uv-eval = { path = "../../uv-eval" }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+uuid = { version = "1", features = ["v4"] }
